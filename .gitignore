@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Models (Joblib binaries are rebuilt via train.py)
+models/*.joblib
+
+# Local Output Reports
+ranking_report.csv
+*rankings.csv
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
